@@ -1,0 +1,14 @@
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\bin\Debug\net8.0\BibGregoire_Intwali.exe
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\bin\Debug\net8.0\BibGregoire_Intwali.deps.json
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\bin\Debug\net8.0\BibGregoire_Intwali.runtimeconfig.json
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\bin\Debug\net8.0\BibGregoire_Intwali.dll
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\bin\Debug\net8.0\BibGregoire_Intwali.pdb
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.GeneratedMSBuildEditorConfig.editorconfig
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.AssemblyInfoInputs.cache
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.AssemblyInfo.cs
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.csproj.CoreCompileInputs.cache
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.dll
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\refint\BibGregoire_Intwali.dll
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.pdb
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\BibGregoire_Intwali.genruntimeconfig.cache
+D:\AP2024-2025\OO programmeren\BibGregoire_Intwali\BibGregoire_Intwali\obj\Debug\net8.0\ref\BibGregoire_Intwali.dll
